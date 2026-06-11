@@ -1,0 +1,117 @@
+{
+  "tipos": [
+    { "id": "cesta", "nome": "Cesta" },
+    { "id": "caneca", "nome": "Caneca" },
+    { "id": "copo-stanley", "nome": "Copo Stanley" },
+    { "id": "foto", "nome": "Foto" },
+    { "id": "porta-retrato", "nome": "Porta-retrato" }
+  ],
+  "ocasioes": [
+    { "id": "natal", "nome": "Natal" },
+    { "id": "ano-novo", "nome": "Ano Novo" },
+    { "id": "dia-das-maes", "nome": "Dia das Mães" },
+    { "id": "dia-dos-namorados", "nome": "Dia dos Namorados" },
+    { "id": "aniversario", "nome": "Aniversário" }
+  ],
+  "produtos": [
+    {
+      "id": "cesta-cafe-001",
+      "nome": "Cesta Café da Manhã Especial",
+      "descricao": "Cesta com pães artesanais, geleias, frutas e mensagem personalizada para começar o dia com carinho.",
+      "preco": 169.9,
+      "tipo": "cesta",
+      "datas": ["aniversario", "dia-das-maes"],
+      "tags": ["presente", "feminino", "premium", "cafe", "surpresa"],
+      "imagem": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "cesta-vinho-001",
+      "nome": "Cesta Vinho & Queijos",
+      "descricao": "Vinho selecionado, tábua de queijos, geleia e pães. Perfeita para uma noite a dois.",
+      "preco": 249.9,
+      "tipo": "cesta",
+      "datas": ["dia-dos-namorados", "ano-novo"],
+      "tags": ["premium", "vinho", "presente", "casal", "adulto"],
+      "imagem": "https://images.unsplash.com/photo-1510629239065-9c2d457dccdd?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "caneca-natal-001",
+      "nome": "Caneca Natal Vermelha",
+      "descricao": "Caneca de cerâmica com arte natalina personalizada com o nome de quem você ama.",
+      "preco": 39.9,
+      "tipo": "caneca",
+      "datas": ["natal"],
+      "tags": ["ceramica", "presente", "vermelho", "natal"],
+      "imagem": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "caneca-foto-001",
+      "nome": "Caneca com Foto Personalizada",
+      "descricao": "Sua memória favorita estampada em uma caneca de cerâmica de alta qualidade.",
+      "preco": 49.9,
+      "tipo": "caneca",
+      "datas": ["aniversario", "dia-das-maes", "dia-dos-namorados"],
+      "tags": ["foto", "presente", "personalizado", "memoria"],
+      "imagem": "https://images.unsplash.com/photo-1572119865084-43c285814d63?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "stanley-grav-001",
+      "nome": "Copo Stanley com Gravação a Laser",
+      "descricao": "Copo térmico Stanley 473ml com sua frase ou nome gravado a laser. Durabilidade garantida.",
+      "preco": 189.9,
+      "tipo": "copo-stanley",
+      "datas": ["aniversario", "dia-dos-namorados"],
+      "tags": ["termico", "gravacao", "premium", "presente", "masculino"],
+      "imagem": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "stanley-grav-002",
+      "nome": "Stanley Quencher 1.2L Personalizado",
+      "descricao": "O queridinho das redes sociais, agora com gravação exclusiva. Diversas cores disponíveis.",
+      "preco": 299.9,
+      "tipo": "copo-stanley",
+      "datas": ["aniversario", "dia-das-maes"],
+      "tags": ["termico", "gravacao", "premium", "tendencia", "feminino"],
+      "imagem": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "foto-poster-001",
+      "nome": "Pôster Foto em Alta Definição",
+      "descricao": "Sua foto impressa em papel fotográfico premium 30x40cm. Pronta para emoldurar.",
+      "preco": 59.9,
+      "tipo": "foto",
+      "datas": ["aniversario"],
+      "tags": ["impressao", "presente", "memoria", "decoracao"],
+      "imagem": "https://images.unsplash.com/photo-1551913902-c92207136625?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "portaretrato-mdf-001",
+      "nome": "Porta-retrato MDF Personalizado",
+      "descricao": "Porta-retrato em MDF com gravação personalizada, foto e mensagem especial.",
+      "preco": 79.9,
+      "tipo": "porta-retrato",
+      "datas": ["dia-das-maes", "aniversario"],
+      "tags": ["mdf", "presente", "memoria", "personalizado", "decoracao"],
+      "imagem": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80",
+      "ativo": true
+    },
+    {
+      "id": "portaretrato-painel-001",
+      "nome": "Painel de Fotos Família",
+      "descricao": "Painel com múltiplas fotos da família, ideal para presentear no Dia das Mães.",
+      "preco": 139.9,
+      "tipo": "porta-retrato",
+      "datas": ["dia-das-maes"],
+      "tags": ["familia", "presente", "memoria", "decoracao", "premium"],
+      "imagem": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800&q=80",
+      "ativo": true
+    }
+  ]
+}
